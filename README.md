@@ -5,9 +5,9 @@ A fully functional clone of **Google Gemini** built with React + Vite, powered b
 ---
 
 ## 📸 Preview
-
-> Add a screenshot of your project here
-> `![App Preview](./screenshot.png)`
+| Desktop | Mobile |
+|---|---|
+| ![Desktop](./Screenshot.png) | ![Mobile](./Screenshot-mobile.png) |
 
 ---
 
