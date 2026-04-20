@@ -10,6 +10,9 @@ A fully functional clone of **Google Gemini** built with React + Vite, powered b
 | ![Desktop](./Screenshot.png) | ![Mobile](./Screenshot-mobile.png) |
 
 ---
+## 🌐 Live Demo
+👉 [Click here to view the live demo](https://gemini-clone-alpha-blush.vercel.app/)
+
 
 ## 🔥 Features
 
